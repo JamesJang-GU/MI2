@@ -1,5 +1,4 @@
 ﻿port,series_name,source_type,timestamp_ms,price,source_url,date,date_str
-Fujairah,Fujairah VLSFO,http_inline,1639094400000,591.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-10,2021-12-10
 Fujairah,Fujairah VLSFO,http_inline,1639353600000,598.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-13,2021-12-13
 Fujairah,Fujairah VLSFO,http_inline,1639440000000,595.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-14,2021-12-14
 Fujairah,Fujairah VLSFO,http_inline,1639526400000,594.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-15,2021-12-15
@@ -1303,7 +1302,7 @@ Fujairah,Fujairah VLSFO,http_inline,1796342400000,799.5,https://shipandbunker.co
 Fujairah,Fujairah VLSFO,http_inline,1796601600000,818.0,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-07,2026-12-07
 Fujairah,Fujairah VLSFO,http_inline,1796688000000,822.0,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-08,2026-12-08
 Fujairah,Fujairah VLSFO,http_inline,1796774400000,818.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-09,2026-12-09
-Rotterdam,Rotterdam VLSFO,http_inline,1639094400000,545.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-10,2021-12-10
+Fujairah,Fujairah VLSFO,http_inline,1796860800000,800.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-10,2026-12-10
 Rotterdam,Rotterdam VLSFO,http_inline,1639353600000,548.0,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-13,2021-12-13
 Rotterdam,Rotterdam VLSFO,http_inline,1639440000000,545.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-14,2021-12-14
 Rotterdam,Rotterdam VLSFO,http_inline,1639526400000,541.0,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-15,2021-12-15
@@ -2607,7 +2606,7 @@ Rotterdam,Rotterdam VLSFO,http_inline,1796342400000,655.0,https://shipandbunker.
 Rotterdam,Rotterdam VLSFO,http_inline,1796601600000,663.0,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-07,2026-12-07
 Rotterdam,Rotterdam VLSFO,http_inline,1796688000000,677.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-08,2026-12-08
 Rotterdam,Rotterdam VLSFO,http_inline,1796774400000,679.0,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-09,2026-12-09
-Singapore,Singapore VLSFO,http_inline,1639094400000,598.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-10,2021-12-10
+Rotterdam,Rotterdam VLSFO,http_inline,1796860800000,667.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-10,2026-12-10
 Singapore,Singapore VLSFO,http_inline,1639353600000,602.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-13,2021-12-13
 Singapore,Singapore VLSFO,http_inline,1639440000000,601.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-14,2021-12-14
 Singapore,Singapore VLSFO,http_inline,1639526400000,595.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-15,2021-12-15
@@ -3911,3 +3910,4 @@ Singapore,Singapore VLSFO,http_inline,1796342400000,838.0,https://shipandbunker.
 Singapore,Singapore VLSFO,http_inline,1796601600000,848.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-07,2026-12-07
 Singapore,Singapore VLSFO,http_inline,1796688000000,838.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-08,2026-12-08
 Singapore,Singapore VLSFO,http_inline,1796774400000,839.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-09,2026-12-09
+Singapore,Singapore VLSFO,http_inline,1796860800000,822.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-10,2026-12-10
