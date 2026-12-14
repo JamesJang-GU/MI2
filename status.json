@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-12-13 05:49:40",
+ "generated_at": "2026-12-14 05:25:55",
  "runs": [
   {
    "module": "sea",
    "ok": true,
-   "seconds": 38.0,
+   "seconds": 45.2,
    "error": null,
-   "finished_at": "2026-12-13 05:48:25"
+   "finished_at": "2026-12-14 05:24:38"
   },
   {
    "module": "linerlytica",
    "ok": true,
    "seconds": 0.2,
    "error": null,
-   "finished_at": "2026-12-13 05:48:25"
+   "finished_at": "2026-12-14 05:24:39"
   },
   {
    "module": "alphaliner",
    "ok": true,
-   "seconds": 4.6,
+   "seconds": 4.2,
    "error": null,
-   "finished_at": "2026-12-13 05:48:30"
+   "finished_at": "2026-12-14 05:24:43"
   },
   {
    "module": "forwarders",
    "ok": true,
    "seconds": 0.7,
    "error": null,
-   "finished_at": "2026-12-13 05:48:30"
+   "finished_at": "2026-12-14 05:24:43"
   },
   {
    "module": "air",
    "ok": true,
-   "seconds": 0.7,
+   "seconds": 0.4,
    "error": null,
-   "finished_at": "2026-12-13 05:48:31"
+   "finished_at": "2026-12-14 05:24:44"
   },
   {
    "module": "oil",
    "ok": true,
-   "seconds": 63.4,
+   "seconds": 63.3,
    "error": null,
-   "finished_at": "2026-12-13 05:49:34"
+   "finished_at": "2026-12-14 05:25:47"
   },
   {
    "module": "macro",
    "ok": true,
-   "seconds": 5.2,
+   "seconds": 8.1,
    "error": null,
-   "finished_at": "2026-12-13 05:49:40"
+   "finished_at": "2026-12-14 05:25:55"
   }
  ]
 }

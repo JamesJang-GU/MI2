@@ -1,22 +1,22 @@
 ﻿Period,VLSFO,MGO,LSMGO,HSFO,graph_date,source_url,port
-2026 Q4,776.0,1316.0,1316.0,675.0,2026-12-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-Full Year 2026,693.0,1175.0,1175.0,603.0,,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-2027 Q1,675.0,1145.0,1145.0,587.0,2027-03-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-2027 Q2,633.0,1073.0,1074.0,550.0,2027-06-30,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-2027 Q3,590.0,1001.0,1002.0,514.0,2027-09-30,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-2027 Q4,547.0,928.0,928.0,476.0,2027-12-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-Full Year 2027,610.0,1035.0,1035.0,531.0,,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
-2026 Q4,950.0,1572.0,1572.0,710.0,2026-12-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-Full Year 2026,848.0,1404.0,1404.0,634.0,,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-2027 Q1,826.0,1367.0,1367.0,618.0,2027-03-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-2027 Q2,775.0,1282.0,1282.0,579.0,2027-06-30,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-2027 Q3,723.0,1196.0,1196.0,540.0,2027-09-30,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-2027 Q4,670.0,1109.0,1109.0,501.0,2027-12-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-Full Year 2027,747.0,1236.0,1236.0,558.0,,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
-2026 Q4,893.0,1351.0,1352.0,731.0,2026-12-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-Full Year 2026,798.0,1207.0,1207.0,653.0,,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-2027 Q1,777.0,1175.0,1176.0,636.0,2027-03-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-2027 Q2,728.0,1102.0,1103.0,596.0,2027-06-30,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-2027 Q3,680.0,1028.0,1029.0,556.0,2027-09-30,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-2027 Q4,630.0,953.0,953.0,516.0,2027-12-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
-Full Year 2027,702.0,1062.0,1063.0,575.0,,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+2026 Q4,755.0,1281.0,1281.0,651.0,2026-12-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+Full Year 2026,693.0,1175.0,1175.0,597.0,,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+2027 Q1,660.0,1120.0,1120.0,570.0,2027-03-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+2027 Q2,637.0,1080.0,1080.0,549.0,2027-06-30,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+2027 Q3,596.0,1012.0,1012.0,514.0,2027-09-30,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+2027 Q4,553.0,937.0,937.0,477.0,2027-12-31,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+Full Year 2027,611.0,1036.0,1036.0,526.0,,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,Rotterdam
+2026 Q4,930.0,1551.0,1551.0,689.0,2026-12-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+Full Year 2026,853.0,1423.0,1423.0,632.0,,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+2027 Q1,813.0,1356.0,1356.0,603.0,2027-03-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+2027 Q2,784.0,1308.0,1308.0,581.0,2027-06-30,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+2027 Q3,734.0,1225.0,1225.0,544.0,2027-09-30,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+2027 Q4,680.0,1135.0,1135.0,504.0,2027-12-31,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+Full Year 2027,752.0,1254.0,1254.0,557.0,,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,Fujairah
+2026 Q4,876.0,1310.0,1310.0,713.0,2026-12-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+Full Year 2026,804.0,1201.0,1202.0,654.0,,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+2027 Q1,766.0,1145.0,1146.0,624.0,2027-03-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+2027 Q2,739.0,1104.0,1105.0,601.0,2027-06-30,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+2027 Q3,692.0,1034.0,1035.0,563.0,2027-09-30,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+2027 Q4,641.0,958.0,959.0,522.0,2027-12-31,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
+Full Year 2027,708.0,1059.0,1059.0,576.0,,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,Singapore
