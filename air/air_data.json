@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 18:59:47",
+  "generated_at": "2026-12-20 18:59:39",
   "source": {
     "name": "Baltic Exchange Airfreight Rate Index",
     "publisher": "Air Cargo News",
@@ -13,8 +13,8 @@
     "unit": "USD/kg"
   },
   "last_sync": {
-    "started_at": "2026-12-19 18:59:47",
-    "finished_at": "2026-12-19 18:59:47",
+    "started_at": "2026-12-20 18:59:39",
+    "finished_at": "2026-12-20 18:59:39",
     "status": "SUCCESS",
     "message": "HISTORICAL_SYNC new=0, updated=0, unchanged=109, total=109",
     "snapshot_id": 129,
