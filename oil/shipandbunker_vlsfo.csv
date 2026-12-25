@@ -1,7 +1,4 @@
 ﻿port,series_name,source_type,timestamp_ms,price,source_url,date,date_str
-VLSFO,VLSFO,series.options.data,1640304000000,548.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-24,2021-12-24
-VLSFO,VLSFO,series.options.data,1640304000000,608.0,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-24,2021-12-24
-VLSFO,VLSFO,series.options.data,1640304000000,620.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-24,2021-12-24
 VLSFO,VLSFO,series.options.data,1640563200000,546.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2021-12-27,2021-12-27
 VLSFO,VLSFO,series.options.data,1640563200000,606.0,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2021-12-27,2021-12-27
 VLSFO,VLSFO,series.options.data,1640563200000,615.5,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2021-12-27,2021-12-27
@@ -3886,3 +3883,6 @@ VLSFO,VLSFO,series.options.data,1797897600000,771.0,https://shipandbunker.com/pr
 VLSFO,VLSFO,series.options.data,1797984000000,641.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-23,2026-12-23
 VLSFO,VLSFO,series.options.data,1797984000000,795.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-23,2026-12-23
 VLSFO,VLSFO,series.options.data,1797984000000,779.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-23,2026-12-23
+VLSFO,VLSFO,series.options.data,1798070400000,641.5,https://shipandbunker.com/prices/emea/nwe/nl-rtm-rotterdam#_VLSFO,2026-12-24,2026-12-24
+VLSFO,VLSFO,series.options.data,1798070400000,788.5,https://shipandbunker.com/prices/emea/me/ae-fjr-fujairah#_VLSFO,2026-12-24,2026-12-24
+VLSFO,VLSFO,series.options.data,1798070400000,776.0,https://shipandbunker.com/prices/apac/sea/sg-sin-singapore#_VLSFO,2026-12-24,2026-12-24
